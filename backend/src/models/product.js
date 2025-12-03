@@ -1,0 +1,1 @@
+module.exports=(s,D)=>s.define('Product',{id:{type:D.INTEGER,autoIncrement:true,primaryKey:true},tenant_id:D.INTEGER,shopify_product_id:D.STRING,title:D.STRING,price:D.FLOAT});

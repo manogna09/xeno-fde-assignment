@@ -1,0 +1,1 @@
+module.exports=(s,D)=>s.define('Customer',{id:{type:D.INTEGER,autoIncrement:true,primaryKey:true},tenant_id:D.INTEGER,shopify_customer_id:D.STRING,first_name:D.STRING,last_name:D.STRING,email:D.STRING,total_spent:D.FLOAT});

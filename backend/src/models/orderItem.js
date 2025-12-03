@@ -1,0 +1,1 @@
+module.exports=(s,D)=>s.define('OrderItem',{id:{type:D.INTEGER,autoIncrement:true,primaryKey:true},order_id:D.INTEGER,product_title:D.STRING,quantity:D.INTEGER,price:D.FLOAT});

@@ -1,0 +1,1 @@
+module.exports=(s,D)=>s.define('Tenant',{id:{type:D.INTEGER,autoIncrement:true,primaryKey:true},shop_domain:D.STRING,access_token:D.STRING});
